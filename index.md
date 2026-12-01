@@ -1,20 +1,9 @@
 ## <span class="wave">👋</span> Welcome!
 
 * * *
-**I am looking for prospective full-time research fellows, postdoctoral researchers, and self-motivated Ph.D. students with a solid mathematical background and a strong interest in sequential decision-making, statistical multiple testing, and supply chain management. If you are interested in joining my group, please feel free to email me with your CV.**
+I joined the [College of Management](https://cm.szu.edu.cn/index.htm) at Shenzhen University as an assistant professor in November 2026. I obtained my Ph.D in Operations Management from The Hong Kong University of Science and Technology in 2026, my M.S in Economics from Peking University in 2022, and my B.A in Economics from Renmin University of China in 2019.
 
-* * *
-### Appointment
-Assistant Professor, [College of Management](https://cm.szu.edu.cn/index.htm), Shenzhen University, 2026 - Present
-
-* * *
-### Education
-Ph.D. in Operations Management, The Hong Kong University of Science and Technology, 2026 (Supervisor: [Prof. Qing Li](https://isom.hkust.edu.hk/faculty-and-staff/directory/imqli))
-
-M.S. in Economics, Peking University, 2022 (Supervisor: [Prof. Xianhua Peng](https://www.phbs.pku.edu.cn/info/1291/101641.htm))
-
-B.A. in Economics, Renmin University of China, 2019
-- Exchange Study, University of California, Davis, 2017-2018
+** Recruiting ** I am looking for full-time research fellows and self-motivated Ph.D. students with a strong interest in sequential decision-making, statistical multiple testing, or supply chain management. If you would like to work with me, please email me with your CV.
 
 * * *
 ### Research Interests

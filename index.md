@@ -1,9 +1,9 @@
 ## <span class="wave">👋</span> Welcome!
 
-* * *
-I joined the [College of Management](https://cm.szu.edu.cn/index.htm) at Shenzhen University as an assistant professor in November 2026. I obtained my Ph.D in Operations Management from The Hong Kong University of Science and Technology in 2026, my M.S in Economics from Peking University in 2022, and my B.A in Economics from Renmin University of China in 2019.
 
-** Recruiting ** I am looking for full-time research fellows and self-motivated Ph.D. students with a strong interest in sequential decision-making, statistical multiple testing, or supply chain management. If you would like to work with me, please email me with your CV.
+I joined the [College of Management](https://cm.szu.edu.cn/index.htm) at Shenzhen University as an assistant professor in November 2026. I obtained my Ph.D in Operations Management from The Hong Kong University of Science and Technology in 2026, M.S in Economics from Peking University in 2022, and B.A in Economics from Renmin University of China in 2019.
+
+**Recruiting:** I am looking for full-time research fellows and self-motivated Ph.D. students with a strong interest in sequential decision-making, statistical multiple testing, or supply chain management. If you would like to work with me, please email me with your CV.
 
 * * *
 ### Research Interests
